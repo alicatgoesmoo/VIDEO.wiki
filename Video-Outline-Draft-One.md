@@ -3,7 +3,7 @@ Video Outline
 
 
 
-1.	Pano of spies
+1.	Pano of spies --> PERCYJACKSON/NINJAS/Machiavelli/Allan Pinkerton/SNOWDEN
 a.	spy music
 2.	International level
 a.	A History of Spying
@@ -23,4 +23,3 @@ e.	Change all the passwords
 f.	
 5.	Ending credits
 a.	SKYFALLLLLLLLLLL!!!!!!! ☺ 
-
