@@ -9,7 +9,7 @@ a.	spy music
 a.	A History of Spying
 i.	Past big spy schemes
 ii.	NSA security base in Utah
-iii.	First internet murdermurdermurdr
+iii.	First internet
 3.	Examples of the dangers
 a.	Addiction to other’s personal lives
 b.	Valuable intel can be exposed
@@ -19,7 +19,7 @@ a.	Eat a cookie
 b.	Wear a tinfoil hat
 c.	And sell your computer
 d.	Don’t share passwords
-e.	Changed passwords
+e.	Change all the passwords
 f.	
 5.	Ending credits
 a.	SKYFALLLLLLLLLLL!!!!!!! ☺ 
