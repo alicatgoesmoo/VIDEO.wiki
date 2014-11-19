@@ -1,0 +1,13 @@
+Tweeter-twitter
+Facestory-Facebook
+Instasnap-Instagram
+Snapgram-Snapchat
+myface-myspace
+Skeepe-Skype
+Question.am-Ask.fm
+wikiknowthings-wikipedia
+guildofgeeks-lol
+webfilm-netflix
+infinity(-)-google+
+tackyfo-pintrest
+rollrr-tumblr
