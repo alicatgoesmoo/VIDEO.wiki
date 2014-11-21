@@ -6,7 +6,8 @@ SPY MUSIC W/ COOL SPIES THROUGH AGES
 -Allan Pinkerton-Dylan
 -SNOWDEN-Dylan
 -James Bond-Josh
--Trench coat guy-Camille
+-Trench coat guy-Josh
+-Dress lady confederate- Camille
 MUSIC LOWERS IN MOOD AND MAN ON COMPUTER IS SEEN
 -Preston
    -computer man
@@ -14,3 +15,5 @@ MUSIC LOWERS IN MOOD AND MAN ON COMPUTER IS SEEN
 -ghost protocol
 THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED
 "CYBERSPYING"
+
+Scene 2
