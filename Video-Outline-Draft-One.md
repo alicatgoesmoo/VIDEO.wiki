@@ -3,7 +3,7 @@ Video Outline
 
 
 
-1.	Pano of spies --> PERCYJACKSON/NINJAS/Machiavelli/Allan Pinkerton/SNOWDEN
+1.	Pano of spies --> PERCYJACKSON/NINJAS/Machiavelli/Allan Pinkerton/SNOWDEN/Bond/Trenchcoat
 a.	spy music
 2.	International level
 a.	A History of Spying
