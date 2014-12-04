@@ -11,15 +11,12 @@ i.	Past big spy schemes
 ii.	NSA security base in Utah
 iii.	First internet
 3.	Examples of the dangers
-a.	Addiction to other’s personal lives
+a.	Account info can be stolen
 b.	Valuable intel can be exposed
-c.	Embarrassing secrets
+c.      Viruses
 4.	How to be safe
-a.	Eat a cookie
-b.	Wear a tinfoil hat
-c.	And sell your computer
-d.	Don’t share passwords
-e.	Change all the passwords
-f.	
+a.	Work on private computers not public
+b.	Don’t share passwords
+c.	Don't download anything until after anti-virally scanning it
 5.	Ending credits
 a.	SKYFALLLLLLLLLLL!!!!!!! ☺ 
