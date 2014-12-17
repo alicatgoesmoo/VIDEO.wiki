@@ -1,19 +1,29 @@
 Scene 1 : Intro Sequence
-SPY MUSIC W/ COOL SPIES THROUGH AGES
--PERCYJACKSON-Ali
--NINJAS-Ali
--Machiavelli-Camille
--Allan Pinkerton-Dylan
--SNOWDEN-Dylan
--James Bond-Josh
--Trench coat guy-Josh
--Dress lady confederate- Camille
+
+<SPY MUSIC W/ COOL SPIES THROUGH AGES>
+
+Percy Jackson-Ali
+
+Ninjas-Ali
+
+Machiavelli-Camille
+
+Allan Pinkerton-Dylan
+
+Snowden-Dylan
+
+James Bond-Josh
+
+Trench coat guy-Josh
+
+Dress lady confederate-Camille
+
 MUSIC LOWERS IN MOOD AND MAN ON COMPUTER IS SEEN
--Preston
-   -computer man
-   -music?
--ghost protocol
+
+-Preston --> computer man (music lowers)
+
 THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED
+
 "CYBERSPYING"
 
 --------------------------------------------------------------------------------------------------------------
