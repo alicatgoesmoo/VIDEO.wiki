@@ -26,7 +26,7 @@ ii. NSA security base in Utah --> NSA made PRISM in 2007
 
 --------------------------------------------------------------------------------------------------------------
 
-Scene 3 : Dangers of being hacked <CUE DEFINITION>
+Scene 3 : Dangers of being hacked <<<CUE DEFINITION>>>
 
 i. Account info can be stolen --> If your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
 
