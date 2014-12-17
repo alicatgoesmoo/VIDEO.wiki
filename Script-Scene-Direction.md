@@ -16,10 +16,9 @@ MUSIC LOWERS IN MOOD AND MAN ON COMPUTER IS SEEN
 THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED
 "CYBERSPYING"
 
-Scene 2 General info about spying
+--------------------------------------------------------------------------------------------------------------
 
-
-a. A History of Spying 
+Scene 2 A History of Spying 
 
 i. Past big spy schemes --> ECHELON co-created by Australia, Canada, New Zealand, the United Kingdom, and the United States. PURPOSE : to monitor the military and diplomatic communications of the Soviet Union and its Eastern Bloc allies during the Cold War
 
@@ -28,5 +27,9 @@ ii. NSA security base in Utah --> NSA made PRISM in 2007
 --------------------------------------------------------------------------------------------------------------
 
 Scene 3 : Dangers of being hacked
+
 i. if your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
+
 ii. Computer viruses currently cause billions of dollars worth of economic damage each year. these viruses cause system failures, waste computer resources, corrupt data, and increase maintenance costs.
+
+--------------------------------------------------------------------------------------------------------------
