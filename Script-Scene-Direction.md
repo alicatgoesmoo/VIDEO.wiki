@@ -33,3 +33,5 @@ i. Account info can be stolen --> If your email is hacked, said hacker can send 
 ii. You can be given viruses --> Computer viruses currently cause billions of dollars worth of economic damage each year. these viruses cause system failures, waste computer resources, corrupt data, and increase maintenance costs.
 
 --------------------------------------------------------------------------------------------------------------
+
+Scene 4 : Protecting yourself (Antiviral software) <CUE DEFINITION>
