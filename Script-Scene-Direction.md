@@ -23,3 +23,8 @@ a. A History of Spying
 i. Past big spy schemes --> ECHELON co-created by Australia, Canada, New Zealand, the United Kingdom, and the United States. PURPOSE : to monitor the military and diplomatic communications of the Soviet Union and its Eastern Bloc allies during the Cold War
 ii. NSA security base in Utah --> NSA made PRISM in 2007
 iii. First internet (??? sorry Josh)
+
+Scene 3 : 
+b. Dangers of being hacked
+i. Computer viruses currently cause billions of dollars worth of economic damage each year,[14] due to causing systems failure, wasting computer resources, corrupting data, increasing maintenance costs
+ii. 
