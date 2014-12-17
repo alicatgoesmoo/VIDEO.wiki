@@ -18,21 +18,23 @@ Dress lady confederate***
 
 Preston --> computer hacker (hackertyper.net)
 
+TENTATIVE///"A new kind of spying..."
+
 <THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED>
 
 "CYBERSPYING"
 
 --------------------------------------------------------------------------------------------------------------
 
-Scene 2 : A History of Spying 
+Scene 2 : A History of CyberSpying <CUE DEFINITION>
 
-i. Past big spy schemes --> ECHELON co-created by Australia, Canada, New Zealand, the United Kingdom, and the United States. Its purpose was to monitor the military and diplomatic communications of the Soviet Union and its Eastern Bloc allies during the Cold War.
+i. Past big schemes --> ECHELON co-created by Australia, Canada, New Zealand, the United Kingdom, and the United States. Its purpose was to monitor the military and diplomatic communications of the Soviet Union and its Eastern Bloc allies during the Cold War.
 
 ii. NSA security base in Utah --> NSA made PRISM in 2007
 
 --------------------------------------------------------------------------------------------------------------
 
-Scene 3 : Dangers of being hacked
+Scene 3 : Dangers of being hacked <CUE DEFINITION>
 
 i. Account info can be stolen --> If your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
 
