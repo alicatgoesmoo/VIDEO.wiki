@@ -1,5 +1,7 @@
 Scene 1 : Intro Sequence
 
+TENTATIVE///"Through the ages, there have been many kinds of spies"
+
 <SPY MUSIC W/ COOL SPIES THROUGH AGES>
 
 Greeks-Ali///Camille
@@ -18,7 +20,7 @@ Dress lady confederate***
 
 Preston --> computer hacker (hackertyper.net)
 
-TENTATIVE///"A new kind of spying..."
+TENTATIVE///"A new kind of spy..."
 
 <THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED>
 
