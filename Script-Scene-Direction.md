@@ -26,5 +26,5 @@ iii. First internet (??? sorry Josh)
 
 Scene 3 : 
 b. Dangers of being hacked
-i. Computer viruses currently cause billions of dollars worth of economic damage each year,[14] due to causing systems failure, wasting computer resources, corrupting data, increasing maintenance costs
-ii. 
+i. if your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
+ii. Computer viruses currently cause billions of dollars worth of economic damage each year,[14] due to causing systems failure, wasting computer resources, corrupting data, increasing maintenance costs
