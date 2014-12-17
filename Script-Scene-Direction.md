@@ -34,8 +34,8 @@ ii. NSA security base in Utah --> NSA made PRISM in 2007
 
 Scene 3 : Dangers of being hacked
 
-i. If your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
+i. Account info can be stolen --> If your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
 
-ii. Computer viruses currently cause billions of dollars worth of economic damage each year. these viruses cause system failures, waste computer resources, corrupt data, and increase maintenance costs.
+ii. You can be given viruses --> Computer viruses currently cause billions of dollars worth of economic damage each year. these viruses cause system failures, waste computer resources, corrupt data, and increase maintenance costs.
 
 --------------------------------------------------------------------------------------------------------------
