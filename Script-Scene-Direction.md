@@ -2,27 +2,23 @@ Scene 1 : Intro Sequence
 
 <SPY MUSIC W/ COOL SPIES THROUGH AGES>
 
-Percy Jackson-Ali
+Greeks-Ali///Camille
 
-Ninjas-Ali
+Ninjas (Japanese)-Ali///Camille
 
-Machiavelli-Camille
+Snowden (American)-Dylan
 
-Allan Pinkerton-Dylan
-
-Snowden-Dylan
-
-James Bond-Josh
+James Bond (British)-Josh
 
 Trench coat guy-Josh
 
-Dress lady confederate-Camille
+Dress lady confederate***
 
-MUSIC LOWERS IN MOOD AND MAN ON COMPUTER IS SEEN
+<MUSIC LOWERS IN MOOD AND MAN ON COMPUTER IS SEEN>
 
--Preston --> computer man (music lowers)
+Preston --> computer hacker (hackertyper.net)
 
-THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED
+<THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED>
 
 "CYBERSPYING"
 
