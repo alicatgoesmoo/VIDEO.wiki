@@ -1,4 +1,4 @@
-INTRO SEQUENCE///
+Scene 1 : Intro Sequence
 SPY MUSIC W/ COOL SPIES THROUGH AGES
 -PERCYJACKSON-Ali
 -NINJAS-Ali
@@ -18,7 +18,7 @@ THEN MUSIC HIGHTENS AND TITLE IS DISPLAYED
 
 --------------------------------------------------------------------------------------------------------------
 
-Scene 2 A History of Spying 
+Scene 2 : A History of Spying 
 
 i. Past big spy schemes --> ECHELON co-created by Australia, Canada, New Zealand, the United Kingdom, and the United States. PURPOSE : to monitor the military and diplomatic communications of the Soviet Union and its Eastern Bloc allies during the Cold War
 
