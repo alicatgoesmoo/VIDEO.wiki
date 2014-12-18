@@ -36,6 +36,9 @@ ii. You can be given viruses --> Computer viruses currently cause billions of do
 
 Scene 4 : Protecting yourself (Antiviral software) <<<[CUE DEFINITION]>>>
 
+i. Don't download anything until after anti-virally scanning it
+ii. Work on private computers not public
+iii. Don’t share passwords
 --------------------------------------------------------------------------------------------------------------
 
 Scene 5 : Role Credits <<<[SKYFALL]>>>
