@@ -6,8 +6,7 @@ STORYBOARD>>> ECHELON spelled out by paper letters (3 colors - add a letter each
   
 NSA: In modern days the NSA (Which stands for National Security Agency) is the extension through which the United States Government monitors the communications in this country. In 2007 the NSA created PRISM, a mass electronic surveillance program which was charged with monitoring suspicious messages sent through the internet. The main base for storing the massive amount of data needed to carry this out is located in Saratoga Springs, Utah. This modern day Big Brother records everyone's emails and retains them for two years. (30 seconds)
   
-STORYBOARD>>> NSA and what it stands for. PRISM TITLE (see picture in MDRIVE) Prism logo where Utah is on BLANK USA. Little dots coalesce from various locations in steady streams. Big spotlight, barbed-wire fence, and air raid siren.
-
+STORYBOARD>>> NSA and what it stands for. PRISM TITLE (see picture in MDRIVE) Big spotlight & barbed-wire fence. Prism logo where Utah is on BLANK USA. Little dots coalesce from various locations in steady streams.
+  
 SCENE III  
 ------------------------------------------------------------------------------------------------------------------        
-D
