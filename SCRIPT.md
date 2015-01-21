@@ -1,6 +1,6 @@
 SCENE II - CyberSpying on a Global Scale (60 seconds)
 ------------------------------------------------------------------------------------------------------------------
-[CUE DEFINITION]
+**[CUE DEFINITION]**
   
 ECHELON: ECHELON was an intelligence system used during the cold war. Co-created by Australia, Canada, New Zealand, the United Kingdom, and the United States, their main purpose was the interception of digital signals. Pooling their resources, they created this collection and analysis network to monitor the communications of the Soviet Union. ECHELON was one of the first cyber-spies, and the birth of this concept marked the beginning of the modern security state, where everything sent through electronic media is observed. (30 Seconds)
   
@@ -12,7 +12,7 @@ STORYBOARD>>> NSA and what it stands for. PRISM TITLE (see picture in MDRIVE) Bi
   
 SCENE III 
 ------------------------------------------------------------------------------------------------------------------ 
-[CUE DEFINITION]
+**[CUE DEFINITION]**
          
 Stolen Intel: When a cyber-spy attempts to infiltrate a private system
 
