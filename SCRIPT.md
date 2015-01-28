@@ -12,7 +12,7 @@ STORYBOARD>>> NSA and what it stands for. PRISM TITLE (see picture in MDRIVE) Bi
 #SCENE III  
 **[CUE DEFINITION]**
          
-Stolen Intel: When a cyber-spy attempts to infiltrate a private system it can jeopardize any valuable intel on the system. This is the most detrimental to large businesses. Just last year Sony was hacked by cyber-spies from North Korea and their employees' personal information was uploaded to the internet. One of the most hard felt consequences of being hacked are viruses (BAD WORDING FIX)
+Stolen Intel: When a cyber-spy attempts to infiltrate a private system it can jeopardize any valuable intel on the system. This is the most detrimental to large businesses. Just last year Sony was hacked by cyber-spies from North Korea and their employees' personal information was uploaded to the internet. One way people are hacked is viruses. (BAD WORDING FIXED?)
 
 Viruses: Computer viruses currently cause billions of dollars worth of economic damage each year. these viruses cause system failures, waste computer resources, corrupt data, and increase maintenance costs.
 
