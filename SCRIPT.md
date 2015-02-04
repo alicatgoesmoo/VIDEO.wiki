@@ -12,10 +12,10 @@ STORYBOARD>>> NSA and what it stands for. PRISM TITLE (see picture in MDRIVE) Bi
 #SCENE III  
 **[CUE DEFINITION]**
          
-Stolen Intel: When a cyber-spy attempts to infiltrate a private system it can jeopardize any valuable intel on the system. This is the most detrimental to large businesses. Just last year Sony was hacked by cyber-spies from North Korea and their employees' personal information was uploaded to the internet. One way people are hacked is viruses. (BAD WORDING FIXED?)
+Stolen Intel: When a cyber-spy attempts to infiltrate a private system it can jeopardize any valuable intel on the system. This is the most detrimental to large businesses. Just last year Sony was hacked by cyber-spies from North Korea and their employees' personal information was uploaded to the internet. Cyberspying directly contradicts a person's right to privacy, whether it's being done by the government or out of someone's basement.
 
-Viruses: Computer viruses currently cause billions of dollars worth of economic damage each year. these viruses cause system failures, waste computer resources, corrupt data, and increase maintenance costs.
+STORYBOARD>>> Cyber spy (8 bit) on computer board steals valuable intel (Computer icons). SONY is written and then North Korean flag comes in and squeezes 1 and 0 from SONY.
 
-If your email is hacked, said hacker can send spam to your associates. These malicious emails may include viruses, to further damage not only your account, but others' as well.
+Viruses:  One of the most common signs of being hacked is having a computer virus. These viruses cause system failures, waste computer resources, and corrupt data. Hackers will use viruses to cover their trail, and most of the time you will not even know the virus is there directly after being hacked. Viruses multiply like parasites, and the damage they cause can compound over a long period of time. Computer viruses currently cause billions of dollars worth of economic damage each year.
 
-Cyberspying directly contradicts a person's right to privacy.
+STORYBOARD>>> Virus crawls across screen (MOST IMPORTANT TO DESIGN) Burning computer caused by the virus. Virus spreading (8 bit WHAT COLOR?) (8bit virus grows similar to cracks and destroys money)
