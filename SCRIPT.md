@@ -18,8 +18,19 @@ STORYBOARD>>> Cyber spy (8 bit) on computer board steals valuable intel (Compute
 
 Viruses:  One of the most common signs of being hacked is having a computer virus. These viruses cause system failures, waste computer resources, and corrupt data. Hackers will use viruses to cover their trail, and most of the time you will not even know the virus is there directly after being hacked. Viruses multiply like parasites, and the damage they cause can compound over a long period of time. Computer viruses currently cause billions of dollars worth of economic damage each year.
 
-STORYBOARD>>> Virus crawls across screen (MOST IMPORTANT TO DESIGN) Burning computer caused by the virus. Virus spreading (8 bit WHAT COLOR?) (8bit virus grows similar to cracks and destroys money)
+STORYBOARD>>> Virus crawls across screen (MOST IMPORTANT TO DESIGN) Burning computer caused by the virus. Virus spreading (8 bit purple) (8bit virus grows similar to cracks and destroys money)
 
-#SCENE IV - Averting a Crisis
+#SCENE IV - How to Combat Cyberspying
 **[CUE DEFINITION]**
 
+Anti-virus Software: One of the simplest ways to combat viruses is through antivirus software. It can be paid for or free, but the purpose is the same. This software scans your computer and anything you download to ensure your computer isn't infected by viruses. While this is a good solution for protecting your computer, it will not protect your data from cyber-spies; Anti-virus software alone is not enough.
+
+STORYBOARD>>>
+
+Data loss prevention software: DLP software will help protect you data by monitoring when crucial data exits a system. This encompasses social security numbers to entire databases of information. DLP software is crucial as it guards against cyber theft and subterfuge.
+
+STORYBOARD>>> DLP as an acronym lined up vertically--Letters in word added sequentially.
+
+Personal firewall: 
+
+STORYBOARD>>>
