@@ -19,3 +19,6 @@ STORYBOARD>>> Cyber spy (8 bit) on computer board steals valuable intel (Compute
 Viruses:  One of the most common signs of being hacked is having a computer virus. These viruses cause system failures, waste computer resources, and corrupt data. Hackers will use viruses to cover their trail, and most of the time you will not even know the virus is there directly after being hacked. Viruses multiply like parasites, and the damage they cause can compound over a long period of time. Computer viruses currently cause billions of dollars worth of economic damage each year.
 
 STORYBOARD>>> Virus crawls across screen (MOST IMPORTANT TO DESIGN) Burning computer caused by the virus. Virus spreading (8 bit WHAT COLOR?) (8bit virus grows similar to cracks and destroys money)
+
+#SCENE IV
+**[CUE DEFINITION]**
