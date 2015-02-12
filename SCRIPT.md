@@ -35,6 +35,6 @@ Personal firewall: A personal firewall is a piece of software (or sometimes hard
 
 STORYBOARD>>> Firewall is built of bricks. Viruses crowd at firewall but cannot enter. Public firewall is built, but it is shorter than personal firewall. 
 
-Conclusion: The combined force of all these layers of antiviral protection results in a secure and safe system. Cyberspying is prevalent in the society of today, but by taking the necessary precautions we can safeguard the society of tomorrow.
+Conclusion: The combined force of all these layers of antiviral protection results in a secure and safe system. Cyberspying is prevalent in the society of today, but by taking the necessary precautions now we can safeguard the society of tomorrow.
 
 STORYBOARD>>> Gauntlet of all three antiviral software is shown with viruses and cyberspies kept out of the system. Cyberspy is shown--big red X is marked through him.
