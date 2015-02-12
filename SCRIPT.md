@@ -25,12 +25,16 @@ STORYBOARD>>> Virus crawls across screen (MOST IMPORTANT TO DESIGN) Burning comp
 
 Anti-virus Software: One of the simplest ways to combat viruses is through antivirus software. It can be paid for or free, but the purpose is the same. This software scans your computer and anything you download to ensure your computer isn't infected by viruses. While this is a good solution for protecting your computer, it will not protect your data from cyber-spies; Anti-virus software alone is not enough.
 
-STORYBOARD>>>
+STORYBOARD>>> Antivirus Software (IN PAINT) shield uses laser to annihilate virus. seen from side shield pivots upwards or downwards and fires upon oncoming viruses
 
 Data loss prevention software: DLP software will help protect you data by monitoring when crucial data exits a system. This encompasses social security numbers to entire databases of information. DLP software is crucial as it guards against cyber theft and subterfuge.
 
-STORYBOARD>>> DLP as an acronym lined up vertically--Letters in word added sequentially.
+STORYBOARD>>> DLP as an acronym lined up vertically--Letters in word added sequentially. Data is placed in safe and cyberspy can't get at it.
 
-Personal firewall: 
+Personal firewall: A personal firewall is a piece of software (or sometimes hardware) designed to prevent cyberspyies and viruses from invading your computer through the internet or a network. Firewalls are usually built into public networks; even so, it can be dangerous to rely on these networks for significant computer work tied to your personal life and profession.
 
-STORYBOARD>>>
+STORYBOARD>>> Firewall is built of bricks. Viruses crowd at firewall but cannot enter. Public firewall is built, but it is shorter than personal firewall. 
+
+Conclusion: The combined force of all these layers of antiviral protection results in a secure and safe system. Cyberspying is prevalent in the society of today, but by taking the necessary precautions we can safeguard the society of tomorrow.
+
+STORYBOARD>>> Gauntlet of all three antiviral software is shown with viruses and cyberspies kept out of the system. Cyberspy is shown--big red X is marked through him.
