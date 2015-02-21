@@ -11,7 +11,7 @@ NSA: In modern days the National Security Agency or NSA is the extension through
   
 STORYBOARD>>> NSA and what it stands for. PRISM TITLE (see picture in MDRIVE) Big spotlight & barbed-wire fence. Prism logo where Utah is on BLANK USA. Little dots coalesce from various locations in steady streams.  
   
-#SCENE III - Dangers of Being Hacked (60 Seconds)
+#SCENE III - Tools of a Cyber-Spy (60 Seconds)
 **[CUE DEFINITION]**
          
 Stolen Intel: When a cyber-spy attempts to infiltrate a private system it can jeopardize any valuable information on the system. This is most detrimental to large businesses. Just last year Sony Corporation was hacked by cyber-spies believed to be from North Korea and employees' personal information was uploaded to the internet.  (25 Seconds)
@@ -25,9 +25,9 @@ STORYBOARD>>> Virus crawls across screen (MOST IMPORTANT TO DESIGN) Burning comp
 #SCENE IV - How to Combat Cyberspying (75 Seconds)
 **[CUE DEFINITION]**
 
-Anti-virus Software: One of the simplest ways to combat viruses is through antivirus software. This software scans your computer and anything you download to ensure your computer isn't infected by viruses. While this is a good solution for protecting your computer, it will not protect your data from cyber-spies; Anti-virus software alone is not enough.
+Anti-spyware Software: One of the simplest ways to combat spyware is through anti-spyware software. This software scans your computer and anything you download to ensure your computer isn't infected by viruses. While this is a good solution for protecting your computer, it will not protect your data from cyber-spies; Anti-virus software alone is not enough.
 
-STORYBOARD>>> Antivirus Software (IN PAINT) shield uses laser to annihilate virus. seen from side shield pivots upwards or downwards and fires upon oncoming viruses.
+STORYBOARD>>> Antispyware Software (IN PAINT) shield uses laser to annihilate virus. seen from side shield pivots upwards or downwards and fires upon oncoming viruses.
 
 Data loss prevention software: DLP software will help protect you data by monitoring when crucial data exits a system. This encompasses social security numbers to entire databases of information. DLP software is crucial as it guards against cyber theft and subterfuge.
 
